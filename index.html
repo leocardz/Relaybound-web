@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b0d0a">
+  <meta name="description" content="Relaybound is a native Resend client for iPhone, iPad, and Mac. Follow email delivery, read your inbox, and switch between workspaces.">
+  <meta property="og:title" content="Relaybound for Resend">
+  <meta property="og:description" content="Follow delivery, read incoming mail, and manage separate Resend workspaces from your Apple devices.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://relaybound.app/">
+  <title>Relaybound — A native client for Resend</title>
+  <link rel="canonical" href="https://relaybound.app/">
+  <link rel="icon" href="./assets/relaybound-icon.webp" type="image/webp">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./" aria-current="page">
+        <img src="./assets/relaybound-icon.webp" width="36" height="36" alt="">
+        <span>Relaybound</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#workflow">Workflow</a></li>
+          <li><a href="#devices">Devices</a></li>
+          <li><a href="./support/">Support</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" aria-labelledby="intro">
+      <div class="hero-copy">
+        <div class="hero-overline">A native client for Resend</div>
+        <h1 id="intro">See what your email is doing.</h1>
+        <p class="hero-description">Follow delivery, read incoming mail, and manage your Resend workspaces on iPhone, iPad, and Mac.</p>
+        <div class="hero-actions">
+          <a class="button" href="#workflow">Explore the workflow</a>
+          <span class="store-status">Coming to the App Store</span>
+        </div>
+      </div>
+
+      <figure class="hero-figure">
+        <div class="device-composition">
+          <picture class="device tablet-frame">
+            <source srcset="./assets/relaybound-ipad-light.webp" media="(prefers-color-scheme: light)">
+            <img src="./assets/relaybound-ipad-dark.webp" width="1440" height="1870" alt="iPad showing the Sent list side by side with a selected message">
+          </picture>
+          <picture class="device phone-frame">
+            <source srcset="./assets/relaybound-iphone-light.webp" media="(prefers-color-scheme: light)">
+            <img src="./assets/relaybound-iphone-dark.webp" width="810" height="1658" alt="iPhone showing sent messages and their delivery status">
+          </picture>
+        </div>
+        <figcaption>Relaybound on iPad and iPhone. Sample workspace shown.</figcaption>
+      </figure>
+    </section>
+
+    <section class="workflow shell" id="workflow" aria-labelledby="workflow-title">
+      <div class="section-intro">
+        <h2 id="workflow-title">From send to delivery.</h2>
+        <p>Check what happened to a message, follow up on a bounce, or switch to the workspace that needs your attention.</p>
+      </div>
+      <div class="workflow-grid">
+        <article class="workflow-card">
+          <span class="workflow-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18M5 15l4-4 3 2 6-7m-4 0h4v4"/></svg>
+          </span>
+          <h3>Track delivery</h3>
+          <p>Search your sent mail, filter by status, and open a message to see its delivery activity.</p>
+        </article>
+        <article class="workflow-card">
+          <span class="workflow-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12.4 18 6H6l-2.5 6.4V18h17v-5.6Z"/><path d="M3.5 12.5H9l1.2 2h3.6l1.2-2h5.5"/></svg>
+          </span>
+          <h3>Read and write mail</h3>
+          <p>Read incoming messages from Resend and send plain text, HTML, or a saved template. Send a copy to yourself first when you want to see the finished draft in your inbox.</p>
+        </article>
+        <article class="workflow-card">
+          <span class="workflow-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="7.5" width="14" height="12" rx="2"/><path d="M7.5 4.5h9M9.5 2h5"/></svg>
+          </span>
+          <h3>Switch workspaces</h3>
+          <p>Keep each account's mail and credentials separate. Manage domains, API keys, webhooks, and logs in the workspace you select.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="device-section shell" id="devices" aria-labelledby="devices-title">
+      <div class="device-section-heading">
+        <h2 id="devices-title">At your desk or away from it.</h2>
+        <p>Bring your Resend account and pick up the tools you need on the device you’re using.</p>
+      </div>
+      <dl class="device-details">
+        <div>
+          <dt>iPhone and iPad</dt>
+          <dd>Check email activity at a glance on iPhone. On iPad, browse the message list and read the selected email side by side when there’s room.</dd>
+        </div>
+        <div>
+          <dt>Mac</dt>
+          <dd>Read mail in a resizable workspace, pin your go-to tools in the sidebar, or press <kbd>⌘K</kbd> to jump to a command.</dd>
+        </div>
+        <div>
+          <dt>Optional push alerts</dt>
+          <dd>Connect a Cloudflare Worker for each workspace. Tapping an alert opens its message in the matching Resend account.</dd>
+        </div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="brand footer-brand" href="./">
+        <img src="./assets/relaybound-icon.webp" width="28" height="28" alt="">
+        <span>Relaybound</span>
+      </a>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="./support/">Support</a></li>
+          <li><a href="./privacy/">Privacy</a></li>
+          <li><a href="./terms/">Terms</a></li>
+          <li><a href="./imprint/">Impressum</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
